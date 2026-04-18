@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.pokemon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.pokemon--card {
+
+    padding: 20px;
+    background: rgb(120, 183, 255);
+    width: 320px;
+    height: 60px;
+    margin: 20px 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.pokemon--card h1 {
+    font-size: 24px;
+}
+
+.pokemon--card:hover {
+    transform: scale(1.1);
+    -webkit-box-shadow: -15px -14px 5px -5px rgba(34, 60, 80, 0.6) inset;
+    -moz-box-shadow: -15px -14px 5px -5px rgba(34, 60, 80, 0.6) inset;
+    box-shadow: -15px -14px 5px -5px rgba(34, 60, 80, 0.6) inset;
+}
